@@ -18,7 +18,7 @@
 
 ### Contact Information
 For questions or feedback, please reach out to the project maintainers:
-- Email: [email@example.com](mailto:email@example.com)
+- Email: [paulyashou81@gmail.com](mailto:paulyashou81@gmail.com)
 
 ### License
 This project is licensed under the [MIT License](LICENSE).
