@@ -9,7 +9,6 @@
 - [Component Library](component-library.md)
 - [State Management](state-management.md)
 - [Routing](routing.md)
-- [API Integration](api-integration.md)
 
 ### Additional Resources
 - [Deployment Guide](deployment-guide.md)
