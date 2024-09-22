@@ -4,7 +4,6 @@
 - [Home](home.md)
 - [Project Overview](project-overview.md)
 - [Frontend Overview](frontend-overview.md)
-- [Component Library](component-library.md)
 - [State Management](state-management.md)
 - [Routing](routing.md)
 
