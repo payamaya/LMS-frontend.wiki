@@ -3,7 +3,6 @@
 ## Footer
 
 ### Useful Links
-- [Home](home.md)
 - [Project Overview](project-overview.md)
 - [Frontend Overview](frontend-overview.md)
 - [State Management](state-management.md)
