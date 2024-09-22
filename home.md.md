@@ -6,10 +6,8 @@ This wiki serves as the documentation hub for the Learning Management System (LM
 ## Table of Contents
 - [Project Overview](project-overview.md)
 - [Frontend Overview](frontend-overview.md)
-- [Component Library](component-library.md)
 - [State Management](state-management.md)
 - [Routing](routing.md)
-- [API Integration](api-integration.md)
 - [Deployment Guide](deployment-guide.md)
 - [Testing](testing.md)
 - [Future Improvements](future-improvements.md)
@@ -28,7 +26,7 @@ If you're interested in contributing to the LMS frontend, please follow these gu
 - Report any issues or feature requests.
 
 ## Contact
-For any questions or feedback, please reach out to the project maintainers via [email@example.com](mailto:email@example.com).
+For any questions or feedback, please reach out to the project maintainers via [paulyashou81@gmail.com](mailto:paulyashou81@gmail.com).
 
 ---
 
