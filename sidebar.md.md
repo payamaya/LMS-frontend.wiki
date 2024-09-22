@@ -1,7 +1,4 @@
 
-### Sidebar Example (`Sidebar.md`)
-
-```markdown
 # LMS Frontend Wiki Sidebar
 
 ## Navigation
